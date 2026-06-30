@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "985436867461",
+    "project_id": "s3reatail",
+    "storage_bucket": "s3reatail.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985436867461:android:56a06e4a63039c37ca12ec",
+        "android_client_info": {
+          "package_name": "com.aistudio.fcmtester.gwyqtz"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBctRfFObSnxdhPC39ouUcM50rAUY8rcwA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985436867461:android:ba5d749fa53f8255ca12ec",
+        "android_client_info": {
+          "package_name": "com.s3retail"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBctRfFObSnxdhPC39ouUcM50rAUY8rcwA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

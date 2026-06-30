@@ -1,0 +1,6 @@
+{
+  "name": "FCM Tester",
+  "description": "An Android application to test Firebase Cloud Messaging (FCM) notifications and messages with live console logging, token generator, and full-featured receiver UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
